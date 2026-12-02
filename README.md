@@ -129,14 +129,14 @@ More examples provided below.
 - Static glyph references, dynamic lookup by file extension, and font installation detection.
 - [Example source](./_examples/simple/main.go)
 
-![simple example](./_examples/simple/demo.gif)
+![simple example](./_examples/simple/demo.webp)
 
 ### Package manager example
 
 - Bubble Tea TUI simulating package installation with glyphs per package type.
 - [Example source](./_examples/package-manager/main.go)
 
-![package-manager example](./_examples/package-manager/demo.gif)
+![package-manager example](./_examples/package-manager/demo.webp)
 
 ---
 

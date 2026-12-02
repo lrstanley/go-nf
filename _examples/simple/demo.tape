@@ -1,19 +1,29 @@
-# go run github.com/charmbracelet/vhs@latest demo.tape
-Output demo.gif
+# reel run demo.tape
+Output demo.webp
 Require go
 
 Set Theme "Dracula+"
-Set FontFamily "JetBrainsMono Nerd Font Mono"
+Set FontFamily "JetBrains Mono"
 Set FontSize 18
-Set Width 1100
-Set Height 500
-Set Margin 20
-Set Padding 40
-Set MarginFill "#674EFF"
-Set BorderRadius 10
+Set Columns 110
+Set Rows 14
+Set Padding 24
+Set Margin 40
+Set MarginFill "135deg #674EFF #FF6B9D"
+Set Shadow "0 20 48 #00000080"
+Set BorderRadius 14
+Set WindowBar Colorful
+Set Title "go-nf · simple"
+Set KeyOverlay false
 Env PS1 "$ "
+Env NERD_FONTS "1"
 
-Type "go run *.go"
+# build once while hidden, so the recording doesn't sit on the compile.
+Hide
+Type "go build -o /dev/null . && clear" Enter
+Wait@2m /\$\s*$/
+Show
 Sleep 500ms
-Enter
+Type "go run ." Enter
+Wait@1m /\$\s*$/
 Sleep 3s
