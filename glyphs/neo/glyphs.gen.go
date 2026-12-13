@@ -938,6 +938,14 @@ var (
 			lightColor:     &color.RGBA{R: 87, G: 99, B: 65, A: 255},
 			lightColorANSI: 58,
 		},
+		"dylib": &neoGlyph{
+			name:           "DynamicLibrary",
+			glyph:          cod.Library,
+			darkColor:      &color.RGBA{R: 220, G: 221, B: 214, A: 255},
+			darkColorANSI:  253,
+			lightColor:     &color.RGBA{R: 73, G: 73, B: 71, A: 255},
+			lightColorANSI: 239,
+		},
 		"ebook": &neoGlyph{
 			name:           "Ebook",
 			glyph:          fae.BookOpenO,
@@ -1244,6 +1252,14 @@ var (
 		},
 		"fnl": &neoGlyph{
 			name:           "Fennel",
+			glyph:          custom.Fennel,
+			darkColor:      &color.RGBA{R: 255, G: 243, B: 215, A: 255},
+			darkColorANSI:  230,
+			lightColor:     &color.RGBA{R: 51, G: 48, B: 43, A: 255},
+			lightColorANSI: 236,
+		},
+		"fnlm": &neoGlyph{
+			name:           "FennelMacros",
 			glyph:          custom.Fennel,
 			darkColor:      &color.RGBA{R: 255, G: 243, B: 215, A: 255},
 			darkColorANSI:  230,
@@ -2898,6 +2914,22 @@ var (
 			lightColor:     &color.RGBA{R: 112, G: 21, B: 22, A: 255},
 			lightColorANSI: 52,
 		},
+		"rbi": &neoGlyph{
+			name:           "Rbi",
+			glyph:          dev.RubyRough,
+			darkColor:      &color.RGBA{R: 112, G: 21, B: 22, A: 255},
+			darkColorANSI:  52,
+			lightColor:     &color.RGBA{R: 112, G: 21, B: 22, A: 255},
+			lightColorANSI: 52,
+		},
+		"rbs": &neoGlyph{
+			name:           "Rbs",
+			glyph:          dev.RubyRough,
+			darkColor:      &color.RGBA{R: 112, G: 21, B: 22, A: 255},
+			darkColorANSI:  52,
+			lightColor:     &color.RGBA{R: 112, G: 21, B: 22, A: 255},
+			lightColorANSI: 52,
+		},
 		"res": &neoGlyph{
 			name:           "ReScript",
 			glyph:          seti.Rescript,
@@ -4179,6 +4211,14 @@ var (
 			darkColorANSI:  56,
 			lightColor:     &color.RGBA{R: 75, G: 50, B: 195, A: 255},
 			lightColorANSI: 56,
+		},
+		".fennelrc": &neoGlyph{
+			name:           "Fennelrc",
+			glyph:          custom.Fennel,
+			darkColor:      &color.RGBA{R: 255, G: 243, B: 215, A: 255},
+			darkColorANSI:  230,
+			lightColor:     &color.RGBA{R: 51, G: 48, B: 43, A: 255},
+			lightColorANSI: 236,
 		},
 		".git-blame-ignore-revs": &neoGlyph{
 			name:           "GitBlameIgnore",

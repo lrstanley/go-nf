@@ -1,7 +1,7 @@
 .DEFAULT_GOAL := generate
 
 export NF_VERSION := 3.5.1
-export NVIM_DEVICONS_VERSION := 58447c1fca354bbf184425e4a8d01deecbd6f3c4
+export NVIM_DEVICONS_VERSION := ff24e6b2dca4468aceb55418aa6938273dadb8eb
 
 license:
 	curl -sL https://liam.sh/-/gh/g/license-header.sh | bash -s
