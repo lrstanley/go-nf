@@ -12,8 +12,8 @@ import (
 
 const (
 	desktopEnvCount = 8
-	fileExtCount    = 494
-	filenameCount   = 221
+	fileExtCount    = 499
+	filenameCount   = 222
 	osCount         = 60
 	wmCount         = 12
 )
