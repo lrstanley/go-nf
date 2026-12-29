@@ -69,10 +69,6 @@
 
 ## :sparkles: Features
 
-> [!WARNING]
-> The scope and design of this module is still a work in progress, and may change
-> before it is considered stable, and a `v1.0.0` release is made.
-
 - :heavy_check_mark: Reference Nerd Font glyphs by their name, rather than hardcoding
   them as strings in your project. Ensures type safety, validation, and better
   documentation.
